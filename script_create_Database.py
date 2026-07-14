@@ -1,6 +1,3 @@
-### Boa parte do dataset será baseado no artigo do MIC: Detecting Novel Associations in Large Data Sets 
-## Mas outras funções serão adicionadas também
-
 import numpy as np
 import pandas as pd
 
