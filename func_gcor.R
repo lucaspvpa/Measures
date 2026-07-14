@@ -6,17 +6,8 @@ estimate_g_correlation <- function(x, y, train_ratio = 0.6) {
   T <- data[indices, ]
   E <- data[-indices, ]
   
-  #y_sorted <- sort(T$y)
-  #if (q %% 2 == 1) {
-  #  y_tilde <- y_sorted[(q + 1) / 2]
-  #} else {
-  #  y_tilde <- mean(y_sorted[c(q / 2, (q+1)/2)])
-  #}
   y_tilde <- median(T$y)
-  
   T_sorted <- T[order(T$x), ]
-  
-  # Candidatos para c: médias entre valores consecutivos de x
   x_values <- T_sorted$x
   c_candidates <- (head(x_values, -1) + tail(x_values, -1)) / 2
   
