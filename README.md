@@ -56,14 +56,14 @@ The CRAN packages come from a snapshot of 1 December 2026 and the GitHub package
 ## Data
 
 The DREAM5 networks come from [Synapse syn2787209](https://www.synapse.org/#!Synapse:syn2787209) (Marbach et al.,
-*Nature Methods* 9, 796–804, 2012). The files used by the pipeline are in `data/`; see [data/README.md](data/README.md).
+*Nature Methods* 9, 796–804, 2012). The files used by the pipeline are in `data/`. See [data/README.md](data/README.md).
 The simulated dataset is described in [synthetic/data/README.md](synthetic/data/README.md).
 
 ## Results
 
 `results/` holds the tables and figures reported in the paper, and no script changes it. `results/extra/` has additional
 figures that are not in the paper, mostly of the *in silico* network. The first script to run copies the tables to
-`output/`, where everything recomputed is written; compare the two folders to check a run. Set the environment variables
+`output/`, where everything recomputed is written. Compare the two folders to check a run. Set the environment variables
 `GRN_DATA` and `GRN_RESULTS` to use other folders in place of `data/` and `output/`.
 
 ## Running
@@ -81,7 +81,7 @@ rv run measures/R/run_network.R --network ecoli
 rv run measures/R/run_network.R --network ecoli --pvalues
 ```
 
-Repeat with `--network insilico`; the `--pvalues` steps are needed only for *E. coli*. Computing every score takes from
+Repeat with `--network insilico`. The `--pvalues` steps are needed only for *E. coli*. Computing every score takes from
 minutes (Pearson) to days (HHG, KMERF, MGC, RMD, empirical likelihood). Measures can be given by name, and `--tfs`,
 `--targets` and `--pairs` restrict the run to the first ones:
 
@@ -122,7 +122,7 @@ uv run python analysis/01_unify_results.py --network insilico
 ```
 
 The others take no argument. Run all steps up to 10 for both networks before scripts 11 and 18. Scripts 01, 03, 05–07
-and 19 need the score matrices or files derived from them; the rest run from the tables of the paper, once
+and 19 need the score matrices or files derived from them. The rest run from the tables of the paper, once
 `00_prepare_data.py` has been run.
 
 ### 3. Simulated data
@@ -136,9 +136,9 @@ uv run python synthetic/plot_power.py
 
 Repeat the first two commands for `--n 100` and `--n 1000`. 
 
-`summarize.py` writes the mean scores (Supplementary 1), the power at α = 0.01 and Table 1; without newly computed
+`summarize.py` writes the mean scores (Supplementary 1), the power at α = 0.01 and Table 1. Without newly computed
 scores, it rebuilds Table 1 from the mean scores of the paper. `plot_power.py` draws the power curves
-(Supplementary 2). `generate.py --n 50` simulates a new dataset with a fixed seed; the dataset of the paper is the one
+(Supplementary 2). `generate.py --n 50` simulates a new dataset with a fixed seed. The dataset of the paper is the one
 in `synthetic/data`.
 
 ## Reproducibility
