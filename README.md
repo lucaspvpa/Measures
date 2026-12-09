@@ -97,7 +97,7 @@ rv run measures/R/run_network.R --network ecoli --tfs 2 --targets 5 --output che
 | Ranks of the gold-standard pairs | `01_unify_results.py` | | 
 | Choice of top *n* | `02_topn_kneedle.py` | Fig. 1 | 
 | MRR, coverage, AUROC, AUPRC | `03_performance.py` | Figs. 4, 12; Table 3 | 
-| Minimal subset of measures | `04_ilp.py` | Fig. 11; Supplementary 5 |
+| Minimal subset of measures | `04_ilp.py` | Fig. 11; Supplementary 4 |
 | Cross-validation of λ | `05_cross_validation.py` | Fig. 2 | 
 | Sensitivity to *n* | `06_sensitivity.py` | Table 2 | 
 | CLR significance | `07_clr.py` | Figs. 5, 6, 13, 14; Tables 7, 8 | 
@@ -106,7 +106,7 @@ rv run measures/R/run_network.R --network ecoli --tfs 2 --targets 5 --output che
 | Similarity between measures | `10_similarity.py` | Figs. 9, 10 | 
 | Comparison of the networks | `11_compare_networks.py` (both) | Tables 4–6 | 
 | GO annotation | `12_go_annotation.py` (*E. coli*) | | 
-| GO enrichment | `13_go_enrichment.py` (*E. coli*) | Figs. 16–18; Supplementary 6 | 
+| GO enrichment | `13_go_enrichment.py` (*E. coli*) | Figs. 16–18; Supplementary 5 | 
 | Taxonomy | `14_taxonomy.py` | Fig. 19 | 
 | Timeline | `15_timeline.py` | Fig. 20 | 
 | Workflow | `16_workflow.py` | Fig. 21 | 
@@ -124,6 +124,11 @@ uv run python analysis/01_unify_results.py --network insilico
 The others take no argument. Run all steps up to 10 for both networks before scripts 11 and 18. Scripts 01, 03, 05–07
 and 19 need the score matrices or files derived from them. The rest run from the tables of the paper, once
 `00_prepare_data.py` has been run.
+
+In `07_clr.py`, each score is compared with the scores of the same target gene against all candidate TFs and of
+the same TF against all target genes (999 for *E. coli*, 1,498 for *in silico*). The negative pairs were drawn with seed
+42: for *E. coli*, as many non-regulating TFs per target gene as it has known regulators; for *in silico*, uniformly
+among all non-regulating pairs of the TFs with known targets. `--sample-negatives` redraws them.
 
 ### 3. Simulated data
 

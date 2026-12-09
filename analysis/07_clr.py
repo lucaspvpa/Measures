@@ -2,8 +2,8 @@ import numpy as np
 import pandas as pd
 from joblib import Parallel, delayed
 
-from common.config import ALPHA, NETWORKS, network_parser
-from common.data import gold_standard, lookup, mask_self_pairs, read_matrix, score_files, strength
+from common.config import ALPHA, NETWORKS, SEED, network_parser
+from common.data import gold_standard, lookup, mask_self_pairs, read_matrix, score_files, strength, target_genes
 from common.measures import LABELS, TESTS
 from common.plots import GRID, NAVY, plt, save, use_style
 from common.stats import auroc, benjamini_hochberg, clr_pvalue, clr_score
@@ -22,9 +22,23 @@ def rates(significant, y, prefix):
     }
 
 
-def analyse(name, path, pvalue_path, net, sample):
+def sample_negatives(gold, stratified):
+    rng = np.random.default_rng(SEED)
+    negatives = gold[gold.label == 0]
+    if not stratified:
+        return negatives.iloc[np.sort(rng.choice(len(negatives), int(gold.label.sum()), replace=False))]
+    drawn = []
+    counts = gold[gold.label == 1].target.value_counts()
+    counts = counts.sort_index(key=lambda g: g.str[1:].astype(int)).sort_values(ascending=False, kind="stable")
+    for target, k in counts.items():
+        candidates = negatives[negatives.target == target]
+        drawn.append(candidates.iloc[rng.choice(len(candidates), min(k, len(candidates)), replace=False)])
+    return pd.concat(drawn).sort_values(["target", "TF"])
+
+
+def analyse(name, path, pvalue_path, net, sample, targets):
     y = sample.label.to_numpy()
-    matrix = mask_self_pairs(strength(read_matrix(path).reindex(index=net.tfs), name))
+    matrix = mask_self_pairs(strength(read_matrix(path).reindex(index=net.tfs, columns=targets), name))
     clr = pd.DataFrame(clr_score(matrix.to_numpy()), matrix.index, matrix.columns)
     scores = lookup(clr, sample)
     q = benjamini_hochberg(clr_pvalue(scores))
@@ -78,16 +92,20 @@ def plot_comparison(table, net):
 
 def main():
     parser = network_parser()
+    parser.add_argument("--sample-negatives", action="store_true", help="redraw negatives.tsv")
     parser.set_defaults(jobs=5)
     args = parser.parse_args()
     net = NETWORKS[args.network]
     gold, files = gold_standard(net), score_files(net)
-    negatives = pd.read_csv(net.data / "negatives.tsv", sep="	")
+    if args.sample_negatives:
+        sample_negatives(gold, net.name == "ecoli").to_csv(net.data / "negatives.tsv", sep="\t", index=False)
+    negatives = pd.read_csv(net.data / "negatives.tsv", sep="\t")
     sample = pd.concat([gold[gold.label == 1], negatives], ignore_index=True)
     methods = files["measure"] | files["test"]
     rows, q = zip(
         *Parallel(n_jobs=args.jobs)(
-            delayed(analyse)(m, path, files["pvalue"].get(m), net, sample) for m, path in methods.items()
+            delayed(analyse)(m, path, files["pvalue"].get(m), net, sample, target_genes(gold))
+            for m, path in methods.items()
         )
     )
     table = pd.DataFrame(rows).sort_values(["type", "clr_TP"], ascending=[True, False])

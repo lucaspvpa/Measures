@@ -6,7 +6,7 @@
 | --- | --- |
 | `ecoli/dream5_ecoli.zip` | Network 3 (*E. coli*): 805 arrays, 4,511 genes, 334 candidate TFs |
 | `insilico/dream5_insilico.zip` | Network 1 (*in silico*): 805 arrays, 1,643 genes, 195 candidate TFs |
-| `*/negatives.tsv` | Balanced sample of negative pairs used in the CLR analysis |
+| `*/negatives.tsv` | Balanced sample of negative pairs used in the CLR analysis (`07_clr.py --sample-negatives` redraws it) |
 
 Each archive holds the expression matrix, transcription factor list, gene identifiers, chip features and gold
 standard of the DREAM5 network inference challenge, as distributed at
