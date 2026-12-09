@@ -94,25 +94,25 @@ rv run measures/R/run_network.R --network ecoli --tfs 2 --targets 5 --output che
 
 | Step | Script | Output |
 | --- | --- | --- |
-| Ranks of the gold-standard pairs | `01_unify_results.py` | | 
-| Choice of top *n* | `02_topn_kneedle.py` | Fig. 1 | 
-| MRR, coverage, AUROC, AUPRC | `03_performance.py` | Figs. 4, 12; Table 3 | 
-| Minimal subset of measures | `04_ilp.py` | Fig. 11; Supplementary 4 |
-| Cross-validation of λ | `05_cross_validation.py` | Fig. 2 | 
-| Sensitivity to *n* | `06_sensitivity.py` | Table 2 | 
-| CLR significance | `07_clr.py` | Figs. 5, 6, 13, 14; Tables 7, 8 | 
-| Recovered and missed regulations | `08_network_figure.py` (*E. coli*) | Fig. 7 | 
-| Detections per regulation | `09_unique_detections.py` | Figs. 3, 8, 15 | 
-| Similarity between measures | `10_similarity.py` | Figs. 9, 10 | 
-| Comparison of the networks | `11_compare_networks.py` (both) | Tables 4–6 | 
-| GO annotation | `12_go_annotation.py` (*E. coli*) | | 
-| GO enrichment | `13_go_enrichment.py` (*E. coli*) | Figs. 16–18; Supplementary 5 | 
-| Taxonomy | `14_taxonomy.py` | Fig. 19 | 
-| Timeline | `15_timeline.py` | Fig. 20 | 
-| Workflow | `16_workflow.py` | Fig. 21 | 
-| Regulations found by all measures | `17_supplementary_scatter.py` | Supplementary 3 | 
+| Ranks of the gold-standard pairs | `01_unify_results.py` | |
+| Choice of top *n* | `02_topn_kneedle.py` | Supplementary 6 (Fig. 1) |
+| MRR, coverage, AUROC, AUPRC | `03_performance.py` | Figs. 2, 10; Table 2 |
+| Minimal subset of measures | `04_ilp.py` | Fig. 9; Supplementary 4 |
+| Cross-validation of λ | `05_cross_validation.py` | Supplementary 6 (Fig. 2) |
+| Sensitivity to *n* | `06_sensitivity.py` | Supplementary 6 (Table 4) |
+| CLR significance | `07_clr.py` | Figs. 3, 4, 11, 12; Tables 6, 7 |
+| Recovered and missed regulations | `08_network_figure.py` (*E. coli*) | Fig. 5 |
+| Detections per regulation | `09_unique_detections.py` | Figs. 1, 6, 13 |
+| Similarity between measures | `10_similarity.py` | Figs. 7, 8 |
+| Comparison of the networks | `11_compare_networks.py` (both) | Tables 3–5 |
+| GO annotation | `12_go_annotation.py` (*E. coli*) | |
+| GO enrichment | `13_go_enrichment.py` (*E. coli*) | Figs. 14–16; Supplementary 5 |
+| Taxonomy | `14_taxonomy.py` | Fig. 17 |
+| Timeline | `15_timeline.py` | Fig. 18 |
+| Workflow | `16_workflow.py` | Fig. 19 |
+| Regulations found by all measures | `17_supplementary_scatter.py` | Supplementary 3 |
 | Substitutions in the ILP subset | `18_substitutions.py` (both) | `comparison/substitutions.csv`, `metric_correlation.csv` |
-| Borda consensus | `19_consensus.py` | `consensus.csv` | 
+| Borda consensus | `19_consensus.py` | `consensus.csv` |
 
 Scripts 00–07, 09, 10, 17 and 19 take `--network`:
 
