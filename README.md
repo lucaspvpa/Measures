@@ -51,7 +51,7 @@ The CRAN packages come from a snapshot of 1 December 2026 and the GitHub package
 | CRAN | acepack, Ball, correlation, DescTools, FORD, ggplot2, KernSmooth, lancor, minerva, princurve, qad, RDM, Taba, testforDEP, wdm, writexl, XICOR |
 | CRAN archive | GiniDecompLY, HHG (required by aLDG), independence |
 | GitHub | [aLDG](https://github.com/JINJINT/aLDG), [canova](https://github.com/liyistat/canova), [rcd](https://github.com/liyi-1989/rcd) |
-| This repository | nlcor 2.3, by Chitta Ranjan and Devleena Banerjee (its GitHub repository no longer exists), and rankPatterns 1.0, by Y. X. Rachel Wang and Jane W. Liang |
+| This repository | nlcor 2.3, by Chitta Ranjan and Devleena Banerjee (its GitHub repository no longer exists), and [rankPatterns 1.0, by Y. X. Rachel Wang and Jane W. Liang](https://www.pnas.org/doi/10.1073/pnas.1417128111) |
 
 ## Data
 
