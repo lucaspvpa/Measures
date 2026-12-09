@@ -1,0 +1,7 @@
+criterion,n,regulations,percent
+p = 0.95,7,2746,68.4
+p = 0.90,12,3074,76.6
+p = 0.85,17,3307,82.4
+"standard
+Kneedle",26,3570,89.0
+selected,16,3263,81.3

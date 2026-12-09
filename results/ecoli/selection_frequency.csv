@@ -1,0 +1,39 @@
+measure,n=17,n=27,n=34
+aLDG,1.0,1.0,1.0
+Ball correlation,0.0,0.0,0.0
+Bergsma–Dassios τ*,0.0,0.0,0.0
+Blomqvist β,0.84,0.48,0.72
+Copula correlation,0.0,0.0,0.0
+Copula statistic,0.64,0.92,0.8
+Distance correlation,0.0,0.0,0.0
+G-correlation,0.16,1.0,1.0
+GMIC,0.0,0.0,0.0
+Gini correlation,0.0,0.0,0.0
+Goodman–Kruskal γ,0.0,0.0,0.0
+Goodman–Kruskal τ,1.0,1.0,1.0
+HSIC,0.88,0.04,0.0
+Hoeffding D,0.0,0.0,0.0
+Hoeffding (refined),0.0,0.0,0.0
+IRD,0.48,0.16,0.68
+Kendall τ,0.0,0.0,0.0
+Lancaster correlation,0.0,0.0,0.0
+Linfoot correlation,1.0,1.0,1.0
+MIC,0.04,0.84,0.72
+Maximal correlation (ACE),1.0,1.0,1.0
+Mutual information (disc.),0.0,0.0,0.0
+nlcor,1.0,1.0,1.0
+Pearson r,0.0,0.08,0.28
+qad,0.0,0.0,0.0
+RDC,0.0,0.0,0.0
+RCD,0.0,0.0,0.0
+RMD (BKR),0.0,0.0,0.0
+RMD (DSS),0.0,0.0,0.0
+RMD (Kendall),0.0,0.0,0.0
+RMD (Spearman),0.0,0.04,0.0
+RMD (ζ1),0.16,0.0,0.0
+Spearman ρ,0.0,0.0,0.0
+TaBa,0.0,0.0,0.0
+TaBaWil,0.0,0.36,0.24
+TaBaWil (rank),0.0,0.0,0.0
+W2,0.0,0.0,0.0
+Chatterjee ξ,0.08,0.4,0.28

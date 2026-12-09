@@ -1,0 +1,102 @@
+lam,k,covered,weight,measures
+0.0,38,3201,38.00000000000001,Maximum_Correlation_Coefficient_(ACE); Blomqvist; Distance_Correlation_euclidian; Generalized_Maximal_Information_Coefficient; GoodmanKruskalGamma; GoodmanKruskalTau; Hilbert_Schmidt_Independence_Criterion; Linfoot_correlation; Maximal_Information_Coefficient; RCD; RMD_bkr; RMD_dss; RMD_kendall; RMD_spearman; RMD_zeta1; Randomized_Dependence_Coefficient; W2; XI_correlation; average_Local_Density_Gap; ball_correlation; bergsma_dassios_tau; copula_correlation; copula_statistic; gcorrelation; gini; hoeffding_D; hoeffding_refined; integrated_rsquare_dependence; kendalltau; lancaster_correlation; mutual_information_discrete; nlcor; pearson; qad; spearman; taba; tabwil; tabwil_rank
+0.0005,24,3200,24.747139725627324,Maximum_Correlation_Coefficient_(ACE); Blomqvist; GoodmanKruskalGamma; GoodmanKruskalTau; Linfoot_correlation; Maximal_Information_Coefficient; RMD_kendall; Randomized_Dependence_Coefficient; W2; XI_correlation; average_Local_Density_Gap; copula_correlation; copula_statistic; gcorrelation; gini; integrated_rsquare_dependence; lancaster_correlation; mutual_information_discrete; nlcor; pearson; qad; taba; tabwil; tabwil_rank
+0.001,22,3194,22.66707273725012,Maximum_Correlation_Coefficient_(ACE); Blomqvist; GoodmanKruskalGamma; GoodmanKruskalTau; Linfoot_correlation; Maximal_Information_Coefficient; RMD_kendall; Randomized_Dependence_Coefficient; W2; XI_correlation; average_Local_Density_Gap; copula_statistic; gcorrelation; gini; integrated_rsquare_dependence; lancaster_correlation; mutual_information_discrete; nlcor; pearson; qad; tabwil; tabwil_rank
+0.0015,21,3190,21.74971705742344,Maximum_Correlation_Coefficient_(ACE); Blomqvist; GoodmanKruskalGamma; GoodmanKruskalTau; Linfoot_correlation; Maximal_Information_Coefficient; RMD_kendall; Randomized_Dependence_Coefficient; XI_correlation; average_Local_Density_Gap; copula_statistic; gcorrelation; gini; integrated_rsquare_dependence; lancaster_correlation; mutual_information_discrete; nlcor; pearson; qad; tabwil; tabwil_rank
+0.002,19,3178,19.696125390151344,Maximum_Correlation_Coefficient_(ACE); Blomqvist; GoodmanKruskalGamma; GoodmanKruskalTau; Linfoot_correlation; RMD_dss; XI_correlation; average_Local_Density_Gap; copula_statistic; gcorrelation; gini; integrated_rsquare_dependence; lancaster_correlation; mutual_information_discrete; nlcor; pearson; qad; tabwil; tabwil_rank
+0.0025,18,3170,18.5845690486408,Maximum_Correlation_Coefficient_(ACE); Blomqvist; GoodmanKruskalGamma; GoodmanKruskalTau; Linfoot_correlation; RMD_dss; XI_correlation; average_Local_Density_Gap; copula_statistic; gcorrelation; gini; integrated_rsquare_dependence; lancaster_correlation; mutual_information_discrete; nlcor; pearson; qad; tabwil
+0.003,17,3162,17.681961863900735,Maximum_Correlation_Coefficient_(ACE); Blomqvist; GoodmanKruskalGamma; GoodmanKruskalTau; Linfoot_correlation; RMD_dss; XI_correlation; average_Local_Density_Gap; copula_statistic; gcorrelation; gini; integrated_rsquare_dependence; lancaster_correlation; mutual_information_discrete; nlcor; qad; tabwil
+0.0035,14,3128,14.440989211464093,Maximum_Correlation_Coefficient_(ACE); GoodmanKruskalGamma; Linfoot_correlation; RMD_dss; XI_correlation; average_Local_Density_Gap; copula_statistic; gcorrelation; gini; integrated_rsquare_dependence; lancaster_correlation; mutual_information_discrete; nlcor; tabwil
+0.004,14,3128,14.440989211464093,Maximum_Correlation_Coefficient_(ACE); GoodmanKruskalGamma; Linfoot_correlation; RMD_dss; XI_correlation; average_Local_Density_Gap; copula_statistic; gcorrelation; gini; integrated_rsquare_dependence; lancaster_correlation; mutual_information_discrete; nlcor; tabwil
+0.0045,14,3128,14.440989211464093,Maximum_Correlation_Coefficient_(ACE); GoodmanKruskalGamma; Linfoot_correlation; RMD_dss; XI_correlation; average_Local_Density_Gap; copula_statistic; gcorrelation; gini; integrated_rsquare_dependence; lancaster_correlation; mutual_information_discrete; nlcor; tabwil
+0.005,13,3112,13.409871584469688,Maximum_Correlation_Coefficient_(ACE); GoodmanKruskalGamma; Linfoot_correlation; RMD_dss; average_Local_Density_Gap; copula_statistic; gcorrelation; gini; integrated_rsquare_dependence; lancaster_correlation; mutual_information_discrete; nlcor; tabwil
+0.0055,13,3112,13.409871584469688,Maximum_Correlation_Coefficient_(ACE); GoodmanKruskalGamma; Linfoot_correlation; RMD_dss; average_Local_Density_Gap; copula_statistic; gcorrelation; gini; integrated_rsquare_dependence; lancaster_correlation; mutual_information_discrete; nlcor; tabwil
+0.006,12,3096,12.564163020245449,Maximum_Correlation_Coefficient_(ACE); GoodmanKruskalGamma; Linfoot_correlation; RMD_dss; average_Local_Density_Gap; copula_statistic; gcorrelation; gini; integrated_rsquare_dependence; mutual_information_discrete; nlcor; tabwil
+0.0065,12,3096,12.564163020245449,Maximum_Correlation_Coefficient_(ACE); GoodmanKruskalGamma; Linfoot_correlation; RMD_dss; average_Local_Density_Gap; copula_statistic; gcorrelation; gini; integrated_rsquare_dependence; mutual_information_discrete; nlcor; tabwil
+0.007,11,3076,11.665325002160273,Maximum_Correlation_Coefficient_(ACE); GoodmanKruskalGamma; Linfoot_correlation; average_Local_Density_Gap; copula_statistic; gcorrelation; gini; integrated_rsquare_dependence; mutual_information_discrete; nlcor; tabwil
+0.0075,10,3054,10.708274887662373,Maximum_Correlation_Coefficient_(ACE); Linfoot_correlation; average_Local_Density_Gap; copula_statistic; gcorrelation; gini; integrated_rsquare_dependence; mutual_information_discrete; nlcor; tabwil
+0.008,10,3054,10.708274887662373,Maximum_Correlation_Coefficient_(ACE); Linfoot_correlation; average_Local_Density_Gap; copula_statistic; gcorrelation; gini; integrated_rsquare_dependence; mutual_information_discrete; nlcor; tabwil
+0.0085,10,3054,10.708274887662373,Maximum_Correlation_Coefficient_(ACE); Linfoot_correlation; average_Local_Density_Gap; copula_statistic; gcorrelation; gini; integrated_rsquare_dependence; mutual_information_discrete; nlcor; tabwil
+0.009,10,3054,10.708274887662373,Maximum_Correlation_Coefficient_(ACE); Linfoot_correlation; average_Local_Density_Gap; copula_statistic; gcorrelation; gini; integrated_rsquare_dependence; mutual_information_discrete; nlcor; tabwil
+0.0095,10,3048,10.510235566409914,Maximum_Correlation_Coefficient_(ACE); Linfoot_correlation; average_Local_Density_Gap; copula_statistic; gcorrelation; integrated_rsquare_dependence; mutual_information_discrete; nlcor; pearson; tabwil
+0.01,9,3004,9.073710477253996,Maximum_Correlation_Coefficient_(ACE); Linfoot_correlation; copula_statistic; gcorrelation; integrated_rsquare_dependence; mutual_information_discrete; nlcor; pearson; tabwil
+0.0105,9,3004,9.073710477253996,Maximum_Correlation_Coefficient_(ACE); Linfoot_correlation; copula_statistic; gcorrelation; integrated_rsquare_dependence; mutual_information_discrete; nlcor; pearson; tabwil
+0.011,9,3004,9.073710477253996,Maximum_Correlation_Coefficient_(ACE); Linfoot_correlation; copula_statistic; gcorrelation; integrated_rsquare_dependence; mutual_information_discrete; nlcor; pearson; tabwil
+0.0115,9,3004,9.073710477253996,Maximum_Correlation_Coefficient_(ACE); Linfoot_correlation; copula_statistic; gcorrelation; integrated_rsquare_dependence; mutual_information_discrete; nlcor; pearson; tabwil
+0.012,8,2950,7.641126342820128,Maximum_Correlation_Coefficient_(ACE); Linfoot_correlation; copula_statistic; gcorrelation; integrated_rsquare_dependence; mutual_information_discrete; nlcor; pearson
+0.0125,8,2950,7.641126342820128,Maximum_Correlation_Coefficient_(ACE); Linfoot_correlation; copula_statistic; gcorrelation; integrated_rsquare_dependence; mutual_information_discrete; nlcor; pearson
+0.013,7,2912,6.698626195112466,Maximum_Correlation_Coefficient_(ACE); W2; copula_statistic; gcorrelation; integrated_rsquare_dependence; mutual_information_discrete; nlcor
+0.0135,7,2912,6.698626195112466,Maximum_Correlation_Coefficient_(ACE); W2; copula_statistic; gcorrelation; integrated_rsquare_dependence; mutual_information_discrete; nlcor
+0.014,7,2912,6.698626195112466,Maximum_Correlation_Coefficient_(ACE); W2; copula_statistic; gcorrelation; integrated_rsquare_dependence; mutual_information_discrete; nlcor
+0.0145,7,2912,6.698626195112466,Maximum_Correlation_Coefficient_(ACE); W2; copula_statistic; gcorrelation; integrated_rsquare_dependence; mutual_information_discrete; nlcor
+0.015,7,2912,6.698626195112466,Maximum_Correlation_Coefficient_(ACE); W2; copula_statistic; gcorrelation; integrated_rsquare_dependence; mutual_information_discrete; nlcor
+0.0155,7,2912,6.698626195112466,Maximum_Correlation_Coefficient_(ACE); W2; copula_statistic; gcorrelation; integrated_rsquare_dependence; mutual_information_discrete; nlcor
+0.016,6,2861,5.7014835550247565,Maximum_Correlation_Coefficient_(ACE); W2; copula_statistic; gcorrelation; integrated_rsquare_dependence; mutual_information_discrete
+0.0165,6,2861,5.7014835550247565,Maximum_Correlation_Coefficient_(ACE); W2; copula_statistic; gcorrelation; integrated_rsquare_dependence; mutual_information_discrete
+0.017,6,2861,5.7014835550247565,Maximum_Correlation_Coefficient_(ACE); W2; copula_statistic; gcorrelation; integrated_rsquare_dependence; mutual_information_discrete
+0.0175,6,2861,5.7014835550247565,Maximum_Correlation_Coefficient_(ACE); W2; copula_statistic; gcorrelation; integrated_rsquare_dependence; mutual_information_discrete
+0.018,6,2861,5.7014835550247565,Maximum_Correlation_Coefficient_(ACE); W2; copula_statistic; gcorrelation; integrated_rsquare_dependence; mutual_information_discrete
+0.0185,6,2861,5.7014835550247565,Maximum_Correlation_Coefficient_(ACE); W2; copula_statistic; gcorrelation; integrated_rsquare_dependence; mutual_information_discrete
+0.019,5,2783,4.385121864786004,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence; mutual_information_discrete; pearson
+0.0195,5,2783,4.385121864786004,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence; mutual_information_discrete; pearson
+0.02,5,2783,4.385121864786004,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence; mutual_information_discrete; pearson
+0.0205,5,2783,4.385121864786004,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence; mutual_information_discrete; pearson
+0.021,5,2783,4.385121864786004,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence; mutual_information_discrete; pearson
+0.0215,5,2783,4.385121864786004,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence; mutual_information_discrete; pearson
+0.022,5,2783,4.385121864786004,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence; mutual_information_discrete; pearson
+0.0225,5,2783,4.385121864786004,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence; mutual_information_discrete; pearson
+0.023,5,2783,4.385121864786004,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence; mutual_information_discrete; pearson
+0.0235,4,2716,3.4825146800459406,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence; mutual_information_discrete
+0.024,4,2716,3.4825146800459406,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence; mutual_information_discrete
+0.0245,4,2716,3.4825146800459406,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence; mutual_information_discrete
+0.025,4,2716,3.4825146800459406,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence; mutual_information_discrete
+0.0255,4,2716,3.4825146800459406,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence; mutual_information_discrete
+0.026,4,2716,3.4825146800459406,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence; mutual_information_discrete
+0.0265,4,2716,3.4825146800459406,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence; mutual_information_discrete
+0.027,4,2716,3.4825146800459406,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence; mutual_information_discrete
+0.0275,4,2716,3.4825146800459406,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence; mutual_information_discrete
+0.028,4,2716,3.4825146800459406,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence; mutual_information_discrete
+0.0285,4,2716,3.4825146800459406,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence; mutual_information_discrete
+0.029,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.0295,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.03,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.0305,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.031,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.0315,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.032,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.0325,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.033,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.0335,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.034,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.0345,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.035,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.0355,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.036,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.0365,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.037,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.0375,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.038,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.0385,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.039,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.0395,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.04,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.0405,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.041,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.0415,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.042,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.0425,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.043,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.0435,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.044,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.0445,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.045,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.0455,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.046,3,2637,2.622306242939197,Maximum_Correlation_Coefficient_(ACE); copula_statistic; integrated_rsquare_dependence
+0.0465,2,2500,1.6958093256765798,Maximum_Correlation_Coefficient_(ACE); copula_statistic
+0.047,2,2500,1.6958093256765798,Maximum_Correlation_Coefficient_(ACE); copula_statistic
+0.0475,2,2500,1.6958093256765798,Maximum_Correlation_Coefficient_(ACE); copula_statistic
+0.048,2,2500,1.6958093256765798,Maximum_Correlation_Coefficient_(ACE); copula_statistic
+0.0485,2,2500,1.6958093256765798,Maximum_Correlation_Coefficient_(ACE); copula_statistic
+0.049,2,2500,1.6958093256765798,Maximum_Correlation_Coefficient_(ACE); copula_statistic
+0.0495,2,2500,1.6958093256765798,Maximum_Correlation_Coefficient_(ACE); copula_statistic
+0.05,2,2500,1.6958093256765798,Maximum_Correlation_Coefficient_(ACE); copula_statistic

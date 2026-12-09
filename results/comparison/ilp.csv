@@ -1,0 +1,19 @@
+item,E. coli,In silico
+n,27,16
+lambda,0.01,0.01
+selected,10,9
+shared,6,6
+measures,"aLDG, Copula statistic, G-correlation, Goodman–Kruskal τ, Linfoot correlation, MIC, Maximal correlation (ACE), nlcor, TaBaWil, Chatterjee ξ","Maximal correlation (ACE), Linfoot correlation, Copula statistic, G-correlation, IRD, Mutual information (disc.), nlcor, Pearson r, TaBaWil"
+regulations,2066,4012
+detectable,1121,3201
+covered,1069,3004
+covered_of_detectable_percent,95.4,93.8
+covered_of_all_percent,51.7,74.9
+best_single_measure,Goodman–Kruskal τ,Maximal correlation (ACE)
+best_single_coverage,612,2208
+cv_measures_per_fold,9.32,9.12
+cv_test_coverage_percent,93.4,93.5
+cv_gain_points,16.32,6.63
+cv_gain_se_points,0.4,0.13
+cv_jaccard,0.77,0.74
+median_jaccard_selected,0.59,0.68

@@ -1,0 +1,40 @@
+measure,name,unique,coverage
+Correlation_principal_curve,CAGC (principal curve),70,332
+average_Local_Density_Gap,aLDG,40,555
+Maximum_Correlation_Coefficient_(ACE),Maximal correlation (ACE),28,562
+Linfoot_correlation,Linfoot correlation,25,587
+GoodmanKruskalTau,Goodman–Kruskal τ,24,612
+gcorrelation,G-correlation,13,472
+nlcor,nlcor,12,544
+copula_statistic,Copula statistic,8,531
+Blomqvist,Blomqvist β,6,467
+XI_correlation,Chatterjee ξ,5,547
+Randomized_Dependence_Coefficient,RDC,5,560
+tabwil,TaBaWil,4,433
+GoodmanKruskalGamma,Goodman–Kruskal γ,4,470
+Hilbert_Schmidt_Independence_Criterion,HSIC,3,597
+Maximal_Information_Coefficient,MIC,3,549
+pearson,Pearson r,3,534
+qad,qad,2,554
+lancaster_correlation,Lancaster correlation,2,499
+Generalized_Maximal_Information_Coefficient,GMIC,1,564
+tabwil_rank,TaBaWil (rank),1,480
+W2,W2,1,501
+RMD_zeta1,RMD (ζ1),1,556
+RMD_dss,RMD (DSS),1,558
+integrated_rsquare_dependence,IRD,1,577
+Distance_Correlation_euclidian,Distance correlation,0,546
+ball_correlation,Ball correlation,0,547
+bergsma_dassios_tau,Bergsma–Dassios τ*,0,502
+RCD,RCD,0,566
+RMD_bkr,RMD (BKR),0,555
+RMD_kendall,RMD (Kendall),0,551
+RMD_spearman,RMD (Spearman),0,557
+copula_correlation,Copula correlation,0,566
+hoeffding_refined,Hoeffding (refined),0,504
+gini,Gini correlation,0,494
+hoeffding_D,Hoeffding D,0,499
+kendalltau,Kendall τ,0,497
+mutual_information_discrete,Mutual information (disc.),0,552
+taba,TaBa,0,488
+spearman,Spearman ρ,0,496

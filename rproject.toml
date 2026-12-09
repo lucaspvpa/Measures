@@ -1,0 +1,32 @@
+[project]
+name = "grn-association-measures"
+r_version = "4.6"
+repositories = [
+    { alias = "CRAN", url = "https://packagemanager.posit.co/cran/2026-12-01" },
+]
+dependencies = [
+    "acepack",
+    "Ball",
+    "correlation",
+    "DescTools",
+    "FORD",
+    "ggplot2",
+    "lancor",
+    "minerva",
+    "princurve",
+    "qad",
+    "RDM",
+    "Taba",
+    "testforDEP",
+    "wdm",
+    "writexl",
+    "XICOR",
+    { name = "HHG", url = "https://cran.r-project.org/src/contrib/Archive/HHG/HHG_2.3.7.tar.gz" },
+    { name = "independence", url = "https://cran.r-project.org/src/contrib/Archive/independence/independence_1.0.1.tar.gz" },
+    { name = "GiniDecompLY", url = "https://cran.r-project.org/src/contrib/Archive/GiniDecompLY/GiniDecompLY_1.0.1.tar.gz" },
+    { name = "aLDG", git = "https://github.com/JINJINT/aLDG", commit = "6565ff125bf799fa3e943db34414a3b942d220d0" },
+    { name = "canova", git = "https://github.com/liyistat/canova", commit = "5f0ea84eb25e53b6f13f3abaeb687db96c56fd79" },
+    { name = "rcd", git = "https://github.com/liyi-1989/rcd", commit = "30f9c19fe81e51c56dc48199f5c3fb2a98736fef" },
+    { name = "nlcor", path = "nlcor_2.3.tar.gz" },
+    { name = "rankPatterns", path = "rankPatterns_1.0.tar.gz" },
+]

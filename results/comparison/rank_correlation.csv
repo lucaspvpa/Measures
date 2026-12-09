@@ -1,0 +1,7 @@
+metric,rho,p,rho_without_CAGC,p_without_CAGC,shared_top10,which,best_ecoli,best_insilico
+MRR,0.5696356275303645,0.00015373154770327628,0.5347412189517452,0.0005428800590953218,4,"IRD, Mutual information (disc.), Pearson r, RMD (DSS)",IRD,Mutual information (disc.)
+coverage,0.31818182470361583,0.04837791387691628,0.26288716838606024,0.11080126690675182,3,"Maximal correlation (ACE), RDC, RMD (DSS)",Goodman–Kruskal τ,Maximal correlation (ACE)
+AUROC,0.48097165991902835,0.0019385052139018401,0.4388882809935442,0.005842022002728458,5,"Mutual information (disc.), RDC, RMD (DSS), RMD (Kendall), RMD (Spearman)",Goodman–Kruskal τ,Maximal correlation (ACE)
+AUPRC,0.08178137651821864,0.6206436689197451,0.0073312178575336475,0.965156671619801,1,RMD (DSS),RCD,Copula statistic
+per_gene_AUPRC,0.5295546558704454,0.0005269655214925158,0.49141043877885987,0.0017299494607464362,3,"Goodman–Kruskal τ, Mutual information (disc.), RMD (DSS)",IRD,Mutual information (disc.)
+unique,0.7506180976524051,3.734837858361556e-08,0.7291253514079294,2.085010849616688e-07,8,"CAGC (principal curve), Chatterjee ξ, Copula statistic, G-correlation, Linfoot correlation, Maximal correlation (ACE), aLDG, nlcor",CAGC (principal curve),CAGC (principal curve)

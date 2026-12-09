@@ -1,0 +1,40 @@
+measure,name,unique,coverage
+Correlation_principal_curve,CAGC (principal curve),62,496
+gcorrelation,G-correlation,29,1554
+Maximum_Correlation_Coefficient_(ACE),Maximal correlation (ACE),20,2208
+nlcor,nlcor,20,2016
+Linfoot_correlation,Linfoot correlation,17,1855
+gini,Gini correlation,17,2033
+average_Local_Density_Gap,aLDG,17,1777
+tabwil,TaBaWil,15,1431
+XI_correlation,Chatterjee ξ,14,1815
+mutual_information_discrete,Mutual information (disc.),11,2140
+integrated_rsquare_dependence,IRD,11,1985
+copula_statistic,Copula statistic,11,2132
+GoodmanKruskalGamma,Goodman–Kruskal γ,11,1918
+Blomqvist,Blomqvist β,10,1584
+GoodmanKruskalTau,Goodman–Kruskal τ,9,1951
+lancaster_correlation,Lancaster correlation,8,2181
+tabwil_rank,TaBaWil (rank),6,1688
+pearson,Pearson r,5,2139
+qad,qad,4,1923
+W2,W2,3,2061
+Maximal_Information_Coefficient,MIC,3,1899
+taba,TaBa,3,1789
+Randomized_Dependence_Coefficient,RDC,3,2118
+Generalized_Maximal_Information_Coefficient,GMIC,1,2008
+copula_correlation,Copula correlation,1,1802
+Hilbert_Schmidt_Independence_Criterion,HSIC,0,1946
+Distance_Correlation_euclidian,Distance correlation,0,2131
+RMD_bkr,RMD (BKR),0,1958
+RMD_dss,RMD (DSS),0,2029
+RMD_kendall,RMD (Kendall),0,1976
+RMD_spearman,RMD (Spearman),0,1973
+bergsma_dassios_tau,Bergsma–Dassios τ*,0,1935
+ball_correlation,Ball correlation,0,1912
+RMD_zeta1,RMD (ζ1),0,1962
+RCD,RCD,0,1844
+kendalltau,Kendall τ,0,1937
+hoeffding_refined,Hoeffding (refined),0,1933
+hoeffding_D,Hoeffding D,0,1941
+spearman,Spearman ρ,0,1929
